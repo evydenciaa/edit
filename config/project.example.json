@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "source_roots": [
+    {"camera": "CAM_A", "path": "C:\\REPLACE_WITH_SOURCE\\CAM_A"},
+    {"camera": "CAM_B", "path": "C:\\REPLACE_WITH_SOURCE\\CAM_B"}
+  ],
+  "work_root": "D:\\REPLACE_WITH_PRIVATE_WORKSPACE",
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "target": {
+    "width": 1920, "height": 1080, "fps": "24000/1001",
+    "color": "SDR Rec.709", "preview_height": 720,
+    "duration_minutes_goal": [6, 9], "pilot_seconds": [30, 60]
+  },
+  "analysis": {
+    "triage_fps": 2, "triage_width": 640, "triage_height": 360,
+    "preferred_max_scale": 1.15, "exception_max_scale": 1.20,
+    "cloud_media_allowed": false
+  },
+  "editor": {"prefer": "premiere", "fallback": "ffmpeg"},
+  "music": {"mode": "local-original-ai", "instrumental": true}
+}
